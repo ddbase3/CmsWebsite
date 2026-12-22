@@ -1,0 +1,15 @@
+{
+	"manifestVersion": 1,
+	"name": "CmsWebsite",
+	"namespace": "Base3\\CmsWebsite",
+	"version": "5.1.2",
+	"description": "Database-backed CMS website and project SingleAuth authorization.",
+	"dependencies": {
+		"Core": ">=5.1.8",
+		"CoreFoundation": ">=5.1.7",
+		"Base3Tools": ">=5.0.0",
+		"UiFoundation": ">=5.0.5",
+		"ContentManagement": ">=5.3.0",
+		"ClientStack": ">=5.0.7"
+	}
+}

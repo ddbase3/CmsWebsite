@@ -4,6 +4,7 @@
 	"namespace": "Base3\\CmsWebsite",
 	"version": "5.1.2",
 	"description": "Database-backed CMS website and project SingleAuth authorization.",
+	"license": "GPL-3.0-or-later",
 	"dependencies": {
 		"Core": ">=5.1.8",
 		"CoreFoundation": ">=5.1.7",
